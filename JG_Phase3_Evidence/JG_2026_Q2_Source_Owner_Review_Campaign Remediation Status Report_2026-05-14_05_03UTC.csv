@@ -1,0 +1,2 @@
+Identity,Type,Source,Source Owner,Account Name,Entitlement Name,Display Name,Description,Decision Comments,Status,Recipient,Requester,Completed,Comments
+Marcus Thompson (JG9005),Entitlement,HR_Source_CSV_Lab,vijay man (vijay),JG9005,Groups,Finance_Approver,Finance_Approver,SoD conflict identified. Finance_Approver conflicts with Finance_Requester held by JG9002 Maria Santos per policy JG_SoD_Finance_RequestApprove. Access revoked per SOX compliance review,Open,vijay man (vijay),vijay man (vijay),,
